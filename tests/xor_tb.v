@@ -4,7 +4,7 @@ module Xor_tb;
   reg b;
   wire out;
 
-  Xor xor1(
+  Xor (
     .a(a),
     .b(b),
     .out(out)
