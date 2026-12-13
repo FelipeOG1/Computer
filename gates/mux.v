@@ -9,7 +9,7 @@ module Mux(
   wire and1;
   wire and2;
   
-  Not nsel(
+  Not (
     .a(sel),
     .out(notsel)
   );
