@@ -1,0 +1,22 @@
+module And_tb;
+
+  reg a;
+  reg b;
+  wire out;
+
+  And and1(
+    .a(a),
+    .b(b)
+    .out(out)
+  );
+
+  initial begin
+  a = 0
+  b = 0
+  #10
+  $display("a=%b  b=%b out=%b", a, b, out);
+  
+  $finish
+  end
+endmodule
+
