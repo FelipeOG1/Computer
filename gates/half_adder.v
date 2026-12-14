@@ -5,8 +5,8 @@ module half_adder(
   output wire sum
 );
 
-  Xor (.a(a), .b(b), .out(sum)); 
-  And (.a(a), .b(b), .out(carry));
+  Xor x1 (.a(a), .b(b), .out(sum)); 
+  And a1 (.a(a), .b(b), .out(carry));
 
 endmodule
 
