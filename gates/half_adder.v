@@ -1,12 +1,21 @@
-module half_adder(
+module HalfAdder(
   input wire a,
   input wire b,
-  output wire carry,
-  output wire sum
+  output wire sum,
+  output wire carry
 );
 
-  Xor x1 (.a(a), .b(b), .out(sum)); 
-  And a1 (.a(a), .b(b), .out(carry));
+  And a1(
+    .a(a),
+    .b(b),
+    .out(carry)
+  );
+  
+  Xor x1(
+    .a(a),
+    .b(b),
+    .out(sum)
+  );
 
 endmodule
 
