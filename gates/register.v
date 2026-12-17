@@ -1,6 +1,7 @@
 module Register(
-  input wire clk,
+  
   input wire [15:0] a,
+  input wire clk,
   input wire load,
   output wire [15:0] out
 );
